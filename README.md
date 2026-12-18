@@ -1,6 +1,6 @@
 # Fact System
 
-A Windows desktop application for retail invoicing and inventory management. I was the sole developer and handled installation, staff training and support. A retail store used the application for approximately five years.
+Fact System is a Windows desktop app for retail invoicing and inventory management. Staff can record purchases, manage customer and supplier details, and create invoices. As items are added to a sale, the app checks stock availability and calculates the total.
 
 ## Code to explore
 
